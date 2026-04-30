@@ -22,7 +22,7 @@
 ## 🧰 Tech Stack
 
 ### 🌐 Frontend
-- HTML5, CSS3
+- HTML, CSS
 - JavaScript
 - React
 - Tailwind CSS
@@ -30,7 +30,7 @@
 ### 🖥️ Backend
 - Java
 - PHP
-- Node.js *(basic, but growing)*
+- Laravel
 
 ### 🗄️ Databases
 - MySQL
