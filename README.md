@@ -1,75 +1,68 @@
-# 👋 Hi, I'm Main Alam
+# Hey, I'm Main Alam
 
-🎓 **Web Application Development (DAW) student**  
-💻 Passionate about **AI, programming, and web development**  
-🧪 I build useful projects… and sometimes *very* not useful ones  
-😎 My friends call me a **Pro Vibe Coder**  
-📍 Spain  
+DAW (Web Application Development) student from Spain passionate about full-stack development, clean UI, and building projects that actually solve problems.
 
----
-
-## 🚀 About Me
-
-- 🎯 Currently studying **Web Application Development (DAW)**
-- 🧠 Into **frontend, backend, and full-stack development**
-- 🛠️ I learn best by **building and breaking things**
-- 🌱 Improving step by step (no speedrun here)
-- 💡 I care about **accessibility, performance, and clean code**
-- 🤖 I use AI as a tool, not a crutch (most of the time)
+I like learning by building, experimenting with new tech, and occasionally breaking everything before fixing it again.
+My friends call me a **Vibe Coder**, but I still care about performance, accessibility, and writing code that makes sense after 2 weeks.
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
-### 🌐 Frontend
-- HTML, CSS
-- JavaScript
-- React
-- Tailwind CSS
+### Frontend
 
-### 🖥️ Backend
-- Java
-- PHP
-- Laravel
+* HTML
+* CSS
+* JavaScript
+* React
+* Tailwind CSS
 
-### 🗄️ Databases
-- MySQL
-- SQLite *(used it, survived it)*
-- IndexedDB *(used it, still learning it)*
+### Backend
 
-### ⚙️ Tools & Others
-- Git & GitHub
-- Vite
-- VS Code
-- AI (copilot, gemini, ChatGPT, claude)
-- Antigravity 🚀
+* Java
+* PHP
+* Laravel
+
+### Databases
+
+* MySQL
+* SQLite
+* IndexedDB
+
+### Tools
+
+* Git & GitHub
+* Vite
+* VS Code
 
 ---
 
-## 📂 Featured Projects
+## What You'll Find Here
 
-🚧 **More projects coming soon!**  
 This GitHub is where I:
-- Practice what I learn in class
-- Build personal & experimental projects
-- Try new tech just to see what happens
-- Improve structure, readability, and vibes
+
+* Build personal and experimental projects
+* Practice what I learn in class
+* Explore new technologies
+* Improve my coding style and project structure
+* Turn random ideas into actual working apps
+
+Some projects are serious.
+Some exist because I thought “it would be funny if this worked.”
 
 ---
 
-## 📈 Goals
+## Current Goals
 
-- 🔹 Build solid **full-stack projects**
-- 🔹 Get *really* good at **JavaScript & React**
-- 🔹 Learn best practices and design patterns
-- 🔹 Create a portfolio that actually represents me
-
----
-
-## 📫 Contact
-
-- 💼 GitHub: https://github.com/Mainalam7084
+* Become a stronger full-stack developer
+* Get really good at JavaScript and React
+* Learn better architecture and design patterns
+* Build projects I'm genuinely proud of
 
 ---
 
-⭐ *Thanks for stopping by! Feel free to explore, star, or judge my repositories.*
+## Contact
+
+GitHub: https://github.com/Mainalam7084
+
+Thanks for stopping by.
